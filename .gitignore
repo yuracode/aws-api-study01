@@ -1,0 +1,107 @@
+# Flask / Python .gitignore (Windows-friendly)
+# Created: 2025-10-24
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+# If the project root itself is a venv (common on Windows), ignore these too:
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Flask
+instance/
+.flaskenv
+.env
+.env.*
+*.env
+# Flask session/cache
+flask_session/
+.cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Unit test / coverage
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+.pytest_cache/
+
+# Type checkers / linters
+.mypy_cache/
+.pyre/
+.pytype/
+ruff_cache/
+
+# IDE / Editor
+.vscode/
+.vscode-test/
+.idea/
+*.iml
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Optional: keys/certs (keep secrets out of VCS)
+*.pem
+*.key
+*.crt
+
+# Optional: AWS local config if accidentally placed in repo
+.aws/
+
+# Static build artifacts (adjust to your project)
+static/dist/
+static/build/
